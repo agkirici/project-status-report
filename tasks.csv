@@ -1,0 +1,6 @@
+task,owner,due,status
+Book venue,Sam,2026-03-01,done
+Confirm speakers,Lee,2026-03-05,open
+Order badges,Ana,2026-03-12,open
+Sign vendor quote,Sam,2026-03-20,blocked
+Draft programme,Lee,2026-04-02,open
